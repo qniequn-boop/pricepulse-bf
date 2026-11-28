@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PricePulse BF — Verified Black Friday &amp; Cyber Monday Deal Ledger</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#/" aria-label="PricePulse BF Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+            <rect x="1.5" y="1.5" width="25" height="25" rx="6" fill="#141517" />
+            <path d="M5.5 17.5L10.5 12.5L14 15.5L22 7.5" stroke="#FF5A36" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="22" cy="7.5" r="2.2" fill="#34D399" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>PricePulse BF</strong>
+          <small>Verified 2026 Deal Ledger</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#/" class="nav-link" data-route="deals">All Deals</a>
+        <a href="#/compare" class="nav-link" data-route="compare">Store Compare</a>
+        <a href="#/audit" class="nav-link" data-route="audit">Honest Audit</a>
+      </nav>
+      <div class="topbar-meta">
+        <span class="live-pill"><span class="dot"></span>Checked Nov 28, 2026 · 15:00 UTC</span>
+        <button type="button" class="saved-btn" id="savedToggleBtn">Saved (<span id="savedCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell main-content" id="appRoot">
+    <div class="boot-state">Loading verified Black Friday &amp; Cyber Monday ledger…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>PricePulse BF</strong> — Independent static Black Friday &amp; Cyber Monday 2026 deal checker. Zero tracking, zero external requests; every store link opens the merchant directly.
+      </div>
+      <div class="footer-note">
+        Prices &amp; sources checked Nov 28, 2026 15:00 UTC. Stock and flash discounts shift through Cyber Monday.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

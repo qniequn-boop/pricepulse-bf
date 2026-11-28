@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals-overview.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-filtered-verdicts.jpg", "path": "#/?category=Monitors+%26+Storage", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-deal-detail.jpg", "path": "#/deal/airpods-pro-3", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-mobile-phone.jpg", "path": "#/", "viewport": { "width": 500, "height": 844 } }
+]
